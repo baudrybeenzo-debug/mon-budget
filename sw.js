@@ -1,4 +1,4 @@
-const CACHE='mon-budget-v36';
+const CACHE='mon-budget-v37';
 const FILES=['./','./index.html','./app.js','./manifest.json','./logo.png','./README.txt'];
 self.addEventListener('install',event=>{
   self.skipWaiting();
